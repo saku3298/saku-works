@@ -70,8 +70,8 @@ main{padding:12px 0 72px}
 
 /* 長期作品：付せん */
 .long-works{margin-top:84px}
-.long-links{display:flex;flex-wrap:wrap;gap:26px 28px;padding:6px 4px 0}
-.note{--c:#fff1a6;--r:-1.6deg;position:relative;display:block;width:min(100%,250px);min-height:128px;padding:20px 20px 16px;
+.long-links{display:flex;flex-wrap:wrap;gap:26px 22px;padding:6px 4px 0}
+.note{--c:#fff1a6;--r:-1.6deg;position:relative;display:block;width:min(100%,240px);min-height:128px;padding:20px 16px 16px;
   background:var(--c);color:var(--ink);text-decoration:none;transform:rotate(var(--r));
   border-radius:2px 2px 26px 2px;box-shadow:0 8px 14px rgba(80,65,40,.16);transition:transform .2s ease,box-shadow .2s ease}
 .note:nth-child(even){--c:#d3ebd9;--r:1.4deg}
@@ -80,8 +80,9 @@ main{padding:12px 0 72px}
   background:radial-gradient(circle at 35% 30%,#fff,#d5513f 55%,#a53a2c);box-shadow:0 3px 4px rgba(0,0,0,.25)}
 .note.tone-red{--c:#f6bdb5}
 .note.tone-blue{--c:#d3e2f1}
+.note.tone-gold{--c:#f6e3a8}
 .note:hover,.note:focus-visible{transform:rotate(0) translateY(-5px);box-shadow:0 14px 20px rgba(80,65,40,.22);outline:none}
-.note strong{display:block;font-family:var(--hand);font-weight:400;font-size:21px;line-height:1.4}
+.note strong{display:block;font-family:var(--hand);font-weight:400;font-size:20px;line-height:1.4;white-space:nowrap}
 .note small{display:block;margin-top:6px;font-size:13px;line-height:1.7;color:#5c574d}
 .note small.note-year{display:flex;align-items:center;gap:8px;margin-top:4px;font-size:13px;line-height:1.5}
 .note-status{display:inline-block;padding:1px 8px;border:1px solid #5c574d;border-radius:3px;font-size:12px;line-height:1.5;letter-spacing:.04em;color:#3d3a33;white-space:nowrap}
